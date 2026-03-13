@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+openai
+moviepy
+ffmpeg-python
+opencv-python
+pillow
+python-dotenv
+requests
